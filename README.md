@@ -21,15 +21,7 @@ A responsive café website for **Luz y Café**, a cozy coffee shop in Ludhiana, 
 | `menu.html` | Standalone full menu page |
 | `style.css` | Shared responsive styles and component layout |
 
-## Run locally
-
-Open `index.html` in any modern browser. For the best local development experience, serve the folder with a simple static server, for example:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit <http://localhost:8000>.
+visit <https://chiragdhand06.github.io/Luz-y-cafe/>.
 
 ## Deploy with GitHub Pages
 
